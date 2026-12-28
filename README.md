@@ -1,16 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=KABIR%20RAJBHANDARI&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Full%20Stack%20Developer&descAlignY=58&descSize=17&color=0:312e81,50:4c1d95,100:6d28d9" width="100%"/>
-
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=850&lines=Full+Stack+Developer+in+Progress;QA+Automation+%7C+API+Testing+%7C+CI%2FCD;AI%2FML+%7C+Data+%7C+Product+Engineering;Building+Reliable+Software+with+Engineering+Discipline" alt="Typing SVG"/>
-</a>
-
-<br/>
-
-<img src="https://img.shields.io/github/followers/Kabir-Rajbhandari?label=FOLLOWERS&style=flat-square&color=4C1D95"/>
-<img src="https://img.shields.io/github/stars/Kabir-Rajbhandari?label=STARS&style=flat-square&color=312E81"/>
-
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=Kabir%20Rajbhandari&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Developer%20In%20Progress&descAlignY=58&descSize=17&color=0:312e81,50:4c1d95,100:6d28d9" width="100%"/>
 </div>
 
 ---
@@ -20,23 +10,6 @@
 I am a **Bachelor of Information Technology student currently in my 6th semester**, focused on developing strong foundations in software engineering, full-stack development, quality engineering, automation, cloud technologies, and applied AI/ML.
 
 My engineering approach is centered around building software that is **maintainable, testable, secure, scalable, and aligned with real product requirements** rather than simply making applications work.
-
-I am actively developing experience across the software lifecycle — from requirements and system design to implementation, API integration, automated testing, CI/CD, database engineering, deployment, and continuous improvement.
-
-My current technical direction combines:
-
-* **Software Engineering** — clean architecture, modular development, OOP, reusable components, maintainability
-* **Full-Stack Development** — modern frontend development, backend APIs, databases, authentication, and integration
-* **Quality Engineering** — Playwright, API testing, Postman/Newman, JMeter, functional and performance testing
-* **DevOps & Automation** — Git, GitHub, GitLab, Jenkins, CI/CD workflows, environment configuration
-* **AI / ML & Data** — Python foundations, machine-learning concepts, data analysis, and intelligent application development
-* **Product Engineering** — transforming requirements into practical, user-focused and technically sustainable systems
-
-### Open To
-
-`Software Engineering Internships` · `QA / Automation Internships` · `Full-Stack Development` · `Junior Software Engineering` · `AI/ML Projects` · `Open Source Collaboration` · `Technical Projects`
-
----
 
 ## Tech Stack
 
@@ -49,7 +22,7 @@ My current technical direction combines:
 ### Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,bootstrap,tailwind,figma&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=react,bootstrap,tailwind&theme=dark"/>
 </p>
 
 ### Backend & Databases
@@ -58,20 +31,12 @@ My current technical direction combines:
 <img src="https://skillicons.dev/icons?i=nodejs,spring,mysql,postgres,mongodb&theme=dark"/>
 </p>
 
-### Cloud, DevOps & Tooling
+### Cloud, DevOps & Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,gitlab,jenkins,aws,docker,postman,vscode,androidstudio&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,jenkins,aws,docker,postman,vscode,androidstudio,figma&theme=dark"/>
 </p>
 
-### Engineering & QA
-
-<p>
-<img src="https://img.shields.io/badge/Playwright-2E2E2E?style=for-the-badge&logo=playwright&logoColor=45BA4B"/>
-<img src="https://img.shields.io/badge/JMeter-2E2E2E?style=for-the-badge&logo=apachejmeter&logoColor=D22128"/>
-<img src="https://img.shields.io/badge/Postman-2E2E2E?style=for-the-badge&logo=postman&logoColor=FF6C37"/>
-<img src="https://img.shields.io/badge/REST%20API-2E2E2E?style=for-the-badge&logo=fastapi&logoColor=009688"/>
-</p>
 
 ## Certifications
 
@@ -101,10 +66,6 @@ Networking and infrastructure concepts supporting broader software engineering k
 
 <a href="https://leetcode.com/">
 <img src="https://img.shields.io/badge/LeetCode-Problem%20Solving-111827?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
-</a>
-
-<a href="https://www.geeksforgeeks.org/">
-<img src="https://img.shields.io/badge/GeeksforGeeks-DSA%20%26%20Programming-111827?style=for-the-badge&logo=geeksforgeeks&logoColor=2F8D46"/>
 </a>
 
 <a href="https://www.hackerrank.com/">
